@@ -98,7 +98,7 @@
       }
       tbody.innerHTML = rows.map(function (r) {
         const p = r.provider;
-        const startText = p.starting_usd === null ? "Verify" : (p.starting_usd === 0 ? "PAYG ($0)" : fmtMoney(p.starting_usd, cur) + "/mo");
+        const startText = p.starting_usd === null ? "See vendor pricing" : (p.starting_usd === 0 ? "PAYG ($0)" : fmtMoney(p.starting_usd, cur) + "/mo");
         const latText = r.lat >= 1000 ? (r.lat / 1000).toFixed(1) + "s" : Math.round(r.lat) + "ms";
         return "<tr>" +
           "<td><strong><a href=\"apis/" + escHtml(p.slug) + "/index.html\">" + escHtml(p.name) + "</a></strong><div style=\"font-size:0.78rem;color:var(--muted);\">" + escHtml(p.free_tier) + "</div></td>" +

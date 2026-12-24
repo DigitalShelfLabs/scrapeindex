@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://digitalshelflabs.github.io/scrapeindex/apis/scrapingant/">
   <link rel="stylesheet" href="../../assets/style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ScrapingAnt", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web, REST API", "url": "https://scrapingant.com", "description": "Headless Chrome scraping API with generous 10,000 free monthly credits"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ScrapingAnt", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web, REST API", "url": "https://scrapingant.com", "description": "Headless Chrome scraping API with generous 10,000 free monthly credits", "offers": {"@type": "Offer", "price": "19", "priceCurrency": "USD"}}</script>
 </head>
 <body>
   <header class="site-header">
@@ -44,7 +44,7 @@
     <div class="grid-4" style="margin-bottom:24px;">
       <div class="kpi"><div class="label">Avg Success Rate</div><div class="value">56.2%</div></div>
       <div class="kpi"><div class="label">Avg Latency</div><div class="value">23.0s</div></div>
-      <div class="kpi"><div class="label">Entry Paid Plan</div><div class="value">Verify</div></div>
+      <div class="kpi"><div class="label">Entry Paid Plan</div><div class="value">$19/mo</div></div>
       <div class="kpi"><div class="label">Benchmark $/1K</div><div class="value">$0&ndash;$23.75</div></div>
     </div>
 
@@ -53,7 +53,7 @@
         <h2>Pricing &amp; Credit Multipliers</h2>
         <p><strong>Free Tier:</strong> 10,000 free credits every month, no credit card required</p>
         <p><strong>Base Cost / 1K:</strong> <span class="mono">$1.00</span> &middot; <strong>JS Multiplier:</strong> <span class="mono">10x</span> &middot; <strong>Residential:</strong> <span class="mono">10x</span> &middot; <strong>JS + Resi:</strong> <span class="mono">25x</span></p>
-        <p style="font-size:0.86rem;color:var(--muted);">10,000 free credits/mo verified; paid tier table JS-rendered (verify_before_launch). Benchmark observed $0–$23.75/1K.</p>
+        <p style="font-size:0.86rem;color:var(--muted);">10,000 free credits/mo. Requests cost 1–25 credits depending on options; the default request (Chrome rendering with standard proxies) costs 10 credits. Paid plans start at Enthusiast, $19/mo for 100K credits.</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Plan</th><th>Monthly</th><th>Included Volume</th></tr></thead>
@@ -62,13 +62,25 @@
           <td class="mono">$0/mo</td>
           <td>10,000 credits/mo</td>
         </tr><tr>
-          <td><strong>Paid Plans</strong></td>
-          <td class="mono">Verify</td>
-          <td>verify_before_launch</td>
+          <td><strong>Enthusiast</strong></td>
+          <td class="mono">$19/mo</td>
+          <td>100,000 credits/mo</td>
+        </tr><tr>
+          <td><strong>Startup</strong></td>
+          <td class="mono">$49/mo</td>
+          <td>500,000 credits/mo</td>
+        </tr><tr>
+          <td><strong>Business</strong></td>
+          <td class="mono">$249/mo</td>
+          <td>3,000,000 credits/mo</td>
+        </tr><tr>
+          <td><strong>Business Pro</strong></td>
+          <td class="mono">$599/mo</td>
+          <td>8,000,000 credits/mo</td>
         </tr></tbody>
           </table>
         </div>
-        <p style="font-size:0.82rem;color:var(--muted);margin-bottom:0;">Status page: Verify before launch &middot; Checked: 2026-12-23</p>
+        <p style="font-size:0.82rem;color:var(--muted);margin-bottom:0;">Status page: Not published &middot; Checked: 2026-12-23</p>
       </section>
 
       <section class="card">
@@ -77,7 +89,7 @@
         <h3>Strengths</h3>
         <ul class="clean"><li>Largest free monthly credit allowance (10,000 credits/mo, no card)</li><li>Horizontally scaled Chrome rendering cluster</li><li>Standalone residential/datacenter proxies also available by GB</li></ul>
         <h3>Trade-offs</h3>
-        <ul class="clean"><li>Lower benchmark success rate (56.2%) and slower average response time (23.0s)</li><li>Paid tier pricing table should be verified live before committing</li></ul>
+        <ul class="clean"><li>Lower benchmark success rate (56.2%) and slower average response time (23.0s)</li><li>Credit cost varies by request type (1–25 credits; 10 for a default Chrome-rendered request), so effective page volume depends on options used</li></ul>
       </section>
     </div>
 
