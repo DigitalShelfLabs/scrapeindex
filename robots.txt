@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://digitalshelflabs.github.io/scrapeindex/sitemap.xml

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Scraping API Benchmarks, Pricing &amp; Cost Calculator (2026) | ScrapeIndex</title>
+  <meta name="description" content="Compare 16 web scraping &amp; web-data APIs across 20 real targets with live cost calculations, credit multipliers, and independent success-rate benchmarks.">
+  <link rel="canonical" href="https://digitalshelflabs.github.io/scrapeindex/">
+  <meta property="og:title" content="Web Scraping API Benchmarks, Pricing &amp; Cost Calculator (2026) | ScrapeIndex">
+  <meta property="og:description" content="Compare 16 web scraping &amp; web-data APIs across 20 real targets with live cost calculations, credit multipliers, and independent success-rate benchmarks.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://digitalshelflabs.github.io/scrapeindex/">
+  <link rel="stylesheet" href="assets/style.css">
+  
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">ScrapeIndex<span>.</span></a>
+      <nav class="main-nav">
+        <a href="index.html#calculator">Cost Calculator</a>
+        <a href="index.html#apis">All 16 APIs</a>
+        <a href="index.html#targets">20 Targets</a>
+        <a href="index.html#comparisons">Comparisons</a>
+        <a href="changelog/index.html">Changelog</a>
+        <button id="theme-toggle" class="theme-btn" type="button">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+    <section class="hero">
+      <h1>Web Scraping &amp; Web-Data API Benchmarks &amp; Cost Calculator</h1>
+      <p class="lead">Compare <strong>16 web scraping APIs</strong> across <strong>20 real-world targets</strong> (320 independent benchmark measurements). Calculate real monthly spend with JavaScript rendering and residential proxy multipliers.</p>
+      <div class="meta-pills">
+        <span class="pill">16 APIs Indexed</span>
+        <span class="pill">20 Benchmarked Sites</span>
+        <span class="pill">120 Head-to-Head Comparisons</span>
+        <span class="pill">Data Verified: 2026-12-23</span>
+      </div>
+    </section>
+
+    <div class="disclosure-bar">Affiliate disclosure: Some outbound links on ScrapeIndex are sponsored or affiliate links. If you subscribe through them, we may earn a commission at no extra cost to you. Benchmark rankings are strictly data-driven from public datasets and never sold.</div>
+
+    <section id="calculator" class="card">
+      <h2>Interactive Scraping Cost &amp; Reliability Calculator</h2>
+      <div class="calc-controls">
+        <div class="control-group">
+          <label for="calc-requests">Monthly Requests</label>
+          <input id="calc-requests" type="number" min="1000" max="50000000" step="10000" value="100000">
+          <input id="calc-requests-range" type="range" min="10000" max="5000000" step="10000" value="100000">
+        </div>
+        <div class="control-group">
+          <label for="calc-difficulty">Target Difficulty / Proxy Mode</label>
+          <select id="calc-difficulty">
+            <option value="standard">Standard (Datacenter / Base Credits)</option>
+            <option value="protected">Protected (Residential / Premium Proxy)</option>
+            <option value="hard_benchmark" selected>Hard Target (Observed Benchmark $/1K)</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="calc-target">Benchmark Target Filter</label>
+          <select id="calc-target"><option value="all">All 20 benchmarked targets (average)</option><option value="amazon.com">amazon.com</option><option value="bestbuy.com">bestbuy.com</option><option value="bing.com">bing.com</option><option value="booking.com">booking.com</option><option value="capterra.com">capterra.com</option><option value="ebay.com">ebay.com</option><option value="g2.com">g2.com</option><option value="github.com">github.com</option><option value="google.com">google.com</option><option value="idealista.com">idealista.com</option><option value="indeed.com">indeed.com</option><option value="instagram.com">instagram.com</option><option value="linkedin.com">linkedin.com</option><option value="reddit.com">reddit.com</option><option value="tripadvisor.com">tripadvisor.com</option><option value="trustpilot.com">trustpilot.com</option><option value="walmart.com">walmart.com</option><option value="x.com">x.com</option><option value="youtube.com">youtube.com</option><option value="zillow.com">zillow.com</option></select>
+        </div>
+        <div class="control-group">
+          <label for="calc-sort">Sort By</label>
+          <select id="calc-sort">
+            <option value="cost">Estimated Monthly Cost (Low &rarr; High)</option>
+            <option value="success" selected>Success Rate (High &rarr; Low)</option>
+            <option value="latency">Avg Latency (Fast &rarr; Slow)</option>
+            <option value="starting">Starting Plan Price</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="calc-currency">Currency &amp; Filter</label>
+          <div style="display:flex;gap:8px;">
+            <select id="calc-currency" style="width:88px;">
+              <option value="USD">USD $</option>
+              <option value="EUR">EUR &euro;</option>
+            </select>
+            <input id="calc-search" type="text" placeholder="Filter API..." style="flex:1;min-width:100px;">
+          </div>
+          <label class="toggle-row"><input id="calc-js" type="checkbox"> Enable JavaScript Rendering</label>
+        </div>
+      </div>
+      <p id="calc-summary" style="font-size:0.9rem;color:var(--muted);margin:0 0 12px;"></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Provider</th>
+              <th>Success Rate</th>
+              <th>Avg Latency</th>
+              <th>Est. $/1K</th>
+              <th>Est. Monthly</th>
+              <th>Starting Plan</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="provider-table-body">
+            <tr>
+              <td><strong><a href="apis/scrape-do/index.html">Scrape.do</a></strong><div style="font-size:0.78rem;color:var(--muted);">1,000 successful API credits/month, all features unlocked</div></td>
+              <td><span class="badge badge-good">99.4%</span></td>
+              <td class="mono">4.2s</td>
+              <td class="mono">$0.12/1K</td>
+              <td class="mono"><strong>$29.00/mo</strong></td>
+              <td class="mono">$29/mo</td>
+              <td><a class="btn" href="https://scrape.do/pricing/" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/decodo/index.html">Decodo (formerly Smartproxy)</a></strong><div style="font-size:0.78rem;color:var(--muted);">verify_before_launch</div></td>
+              <td><span class="badge badge-good">95.9%</span></td>
+              <td class="mono">11.9s</td>
+              <td class="mono">$0.50/1K</td>
+              <td class="mono"><strong>$50.00/mo</strong></td>
+              <td class="mono">Verify</td>
+              <td><a class="btn" href="https://decodo.com/pricing/web-scraping-api" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/apify/index.html">Apify</a></strong><div style="font-size:0.78rem;color:var(--muted);">$5 free usage renewing every month, no card required</div></td>
+              <td><span class="badge badge-good">95.2%</span></td>
+              <td class="mono">19.5s</td>
+              <td class="mono">$1.50/1K</td>
+              <td class="mono"><strong>$150.00/mo</strong></td>
+              <td class="mono">$19/mo</td>
+              <td><a class="btn" href="https://apify.com/pricing" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/bright-data/index.html">Bright Data</a></strong><div style="font-size:0.78rem;color:var(--muted);">5,000 free requests/month</div></td>
+              <td><span class="badge badge-good">94.7%</span></td>
+              <td class="mono">14.6s</td>
+              <td class="mono">$1.50/1K</td>
+              <td class="mono"><strong>$150.00/mo</strong></td>
+              <td class="mono">PAYG ($0)</td>
+              <td><a class="btn" href="https://brightdata.com/pricing/web-unlocker" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/scrapfly/index.html">Scrapfly</a></strong><div style="font-size:0.78rem;color:var(--muted);">1,000 free credits renewing monthly, no card required</div></td>
+              <td><span class="badge badge-good">93.5%</span></td>
+              <td class="mono">4.8s</td>
+              <td class="mono">$0.15/1K</td>
+              <td class="mono"><strong>$30.00/mo</strong></td>
+              <td class="mono">$30/mo</td>
+              <td><a class="btn" href="https://scrapfly.io/pricing" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/oxylabs/index.html">Oxylabs</a></strong><div style="font-size:0.78rem;color:var(--muted);">Free trial available on signup</div></td>
+              <td><span class="badge badge-good">93.4%</span></td>
+              <td class="mono">13.1s</td>
+              <td class="mono">$0.50/1K</td>
+              <td class="mono"><strong>$50.00/mo</strong></td>
+              <td class="mono">$15/mo</td>
+              <td><a class="btn" href="https://oxylabs.io/pricing/web-scraper-api" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/scrapegraphai/index.html">ScrapeGraphAI</a></strong><div style="font-size:0.78rem;color:var(--muted);">500 one-time API credits</div></td>
+              <td><span class="badge badge-warn">88.7%</span></td>
+              <td class="mono">5.8s</td>
+              <td class="mono">$2.00/1K</td>
+              <td class="mono"><strong>$200.00/mo</strong></td>
+              <td class="mono">$20/mo</td>
+              <td><a class="btn" href="https://scrapegraphai.com/pricing" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/webscrapingapi/index.html">WebScrapingAPI</a></strong><div style="font-size:0.78rem;color:var(--muted);">5,000 free requests (plus 100 Google / 100 Amazon trial calls)</div></td>
+              <td><span class="badge badge-warn">86.9%</span></td>
+              <td class="mono">14.8s</td>
+              <td class="mono">$2.45/1K</td>
+              <td class="mono"><strong>$245.00/mo</strong></td>
+              <td class="mono">$19/mo</td>
+              <td><a class="btn" href="https://www.webscrapingapi.com/pricing" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/scrapingbee/index.html">ScrapingBee</a></strong><div style="font-size:0.78rem;color:var(--muted);">1,000 free API credits trial</div></td>
+              <td><span class="badge badge-warn">85.1%</span></td>
+              <td class="mono">22.7s</td>
+              <td class="mono">$0.19/1K</td>
+              <td class="mono"><strong>$19.00/mo</strong></td>
+              <td class="mono">$19/mo</td>
+              <td><a class="btn" href="https://www.scrapingbee.com/pricing/" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/zyte/index.html">Zyte API</a></strong><div style="font-size:0.78rem;color:var(--muted);">Free trial credit, no credit card required</div></td>
+              <td><span class="badge badge-warn">83.0%</span></td>
+              <td class="mono">11.5s</td>
+              <td class="mono">$0.13/1K</td>
+              <td class="mono"><strong>$13.00/mo</strong></td>
+              <td class="mono">PAYG ($0)</td>
+              <td><a class="btn" href="https://www.zyte.com/pricing/" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/zenrows/index.html">ZenRows</a></strong><div style="font-size:0.78rem;color:var(--muted);">5,000 credits/month forever, no card required</div></td>
+              <td><span class="badge badge-warn">81.5%</span></td>
+              <td class="mono">11.0s</td>
+              <td class="mono">$0.42/1K</td>
+              <td class="mono"><strong>$42.00/mo</strong></td>
+              <td class="mono">$19/mo</td>
+              <td><a class="btn" href="https://www.zenrows.com/pricing" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/scrapingdog/index.html">Scrapingdog</a></strong><div style="font-size:0.78rem;color:var(--muted);">100 request credits forever, no credit card required</div></td>
+              <td><span class="badge badge-warn">80.5%</span></td>
+              <td class="mono">6.2s</td>
+              <td class="mono">$0.20/1K</td>
+              <td class="mono"><strong>$40.00/mo</strong></td>
+              <td class="mono">$40/mo</td>
+              <td><a class="btn" href="https://www.scrapingdog.com/pricing/" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/scraperapi/index.html">ScraperAPI</a></strong><div style="font-size:0.78rem;color:var(--muted);">7-day free trial with 5,000 API credits (no card required)</div></td>
+              <td><span class="badge badge-warn">75.5%</span></td>
+              <td class="mono">13.2s</td>
+              <td class="mono">$0.49/1K</td>
+              <td class="mono"><strong>$49.00/mo</strong></td>
+              <td class="mono">$49/mo</td>
+              <td><a class="btn" href="https://www.scraperapi.com/pricing/" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/firecrawl/index.html">Firecrawl</a></strong><div style="font-size:0.78rem;color:var(--muted);">1,000 credits/month (500 searches or 1,000 pages)</div></td>
+              <td><span class="badge badge-bad">66.5%</span></td>
+              <td class="mono">3.2s</td>
+              <td class="mono">$0.83/1K</td>
+              <td class="mono"><strong>$83.00/mo</strong></td>
+              <td class="mono">$16/mo</td>
+              <td><a class="btn" href="https://www.firecrawl.dev/pricing" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/scrapingant/index.html">ScrapingAnt</a></strong><div style="font-size:0.78rem;color:var(--muted);">10,000 free credits every month, no credit card required</div></td>
+              <td><span class="badge badge-bad">56.2%</span></td>
+              <td class="mono">23.0s</td>
+              <td class="mono">$1.00/1K</td>
+              <td class="mono"><strong>$100.00/mo</strong></td>
+              <td class="mono">Verify</td>
+              <td><a class="btn" href="https://scrapingant.com/pricing/" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr><tr>
+              <td><strong><a href="apis/serpapi/index.html">SerpApi</a></strong><div style="font-size:0.78rem;color:var(--muted);">250 free searches/month</div></td>
+              <td><span class="badge badge-bad">10.0%</span></td>
+              <td class="mono">774ms</td>
+              <td class="mono">$25.00/1K</td>
+              <td class="mono"><strong>$2,500.00/mo</strong></td>
+              <td class="mono">Verify</td>
+              <td><a class="btn" href="https://serpapi.com/pricing" rel="sponsored noopener noreferrer" target="_blank">Visit &rarr;</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <script id="directory-data" type="application/json">{"fx_usd_to_eur":0.9365,"providers":[{"slug":"scrape-do","name":"Scrape.do","tagline":"High-success-rate WAF-bypass scraping API with zero feature gating across plans","free_tier":"1,000 successful API credits/month, all features unlocked","starting_usd":29,"base_cost":0.116,"js_mult":5,"res_mult":10,"js_res_mult":25,"avg_sr":0.9939,"avg_lat":4191.0,"avg_bench_cost":0.87,"affiliate_url":"https://scrape.do/pricing/","targets":{"amazon.com":{"sr":1,"lat":3367,"cost":0.11},"bestbuy.com":{"sr":0.999,"lat":4386,"cost":1.1},"bing.com":{"sr":1,"lat":1058,"cost":0.11},"booking.com":{"sr":0.987,"lat":4572,"cost":0.11},"capterra.com":{"sr":1,"lat":9139,"cost":1.1},"ebay.com":{"sr":0.995,"lat":2499,"cost":0.11},"g2.com":{"sr":0.997,"lat":10166,"cost":2.75},"github.com":{"sr":1,"lat":2960,"cost":0.11},"google.com":{"sr":1,"lat":1851,"cost":1.1},"idealista.com":{"sr":1,"lat":992,"cost":1.1},"indeed.com":{"sr":1,"lat":8259,"cost":1.1},"instagram.com":{"sr":0.999,"lat":1328,"cost":0.11},"linkedin.com":{"sr":0.998,"lat":5189,"cost":3.3},"reddit.com":{"sr":1,"lat":1963,"cost":1.1},"tripadvisor.com":{"sr":1,"lat":2610,"cost":1.1},"trustpilot.com":{"sr":0.997,"lat":3208,"cost":1.1},"walmart.com":{"sr":0.998,"lat":5079,"cost":0.11},"x.com":{"sr":0.908,"lat":10184,"cost":0.55},"youtube.com":{"sr":1,"lat":2411,"cost":0.11},"zillow.com":{"sr":1,"lat":2599,"cost":1.1}}},{"slug":"decodo","name":"Decodo (formerly Smartproxy)","tagline":"High-reliability web scraping API backed by a massive residential proxy network","free_tier":"verify_before_launch","starting_usd":null,"base_cost":0.5,"js_mult":3,"res_mult":1,"js_res_mult":3,"avg_sr":0.959,"avg_lat":11908.0,"avg_bench_cost":0.86,"affiliate_url":"https://decodo.com/pricing/web-scraping-api","targets":{"amazon.com":{"sr":1,"lat":4237,"cost":0.5},"bestbuy.com":{"sr":0.79,"lat":24371,"cost":1.5},"bing.com":{"sr":1,"lat":3782,"cost":0.5},"booking.com":{"sr":0.98,"lat":25801,"cost":0.75},"capterra.com":{"sr":1,"lat":3645,"cost":0.75},"ebay.com":{"sr":1,"lat":5004,"cost":1},"g2.com":{"sr":0.6,"lat":47643,"cost":1.5},"github.com":{"sr":1,"lat":2591,"cost":0.5},"google.com":{"sr":0.99,"lat":2855,"cost":0.5},"idealista.com":{"sr":1,"lat":4191,"cost":1},"indeed.com":{"sr":1,"lat":4521,"cost":1},"instagram.com":{"sr":1,"lat":4023,"cost":0.75},"linkedin.com":{"sr":1,"lat":2979,"cost":0.5},"reddit.com":{"sr":1,"lat":2275,"cost":0.5},"tripadvisor.com":{"sr":1,"lat":8552,"cost":1},"trustpilot.com":{"sr":1,"lat":24462,"cost":0.75},"walmart.com":{"sr":1,"lat":6876,"cost":1},"x.com":{"sr":1,"lat":18277,"cost":0.75},"youtube.com":{"sr":0.82,"lat":3139,"cost":1.5},"zillow.com":{"sr":1,"lat":38936,"cost":1}}},{"slug":"apify","name":"Apify","tagline":"Full-stack web scraping & automation cloud with 4,000+ ready-made Actors and MCP support","free_tier":"$5 free usage renewing every month, no card required","starting_usd":19,"base_cost":1.5,"js_mult":2,"res_mult":2,"js_res_mult":4,"avg_sr":0.9525,"avg_lat":19538.5,"avg_bench_cost":7.04,"affiliate_url":"https://apify.com/pricing","targets":{"amazon.com":{"sr":0.8,"lat":14542,"cost":5},"bestbuy.com":{"sr":1,"lat":11565,"cost":10.15},"bing.com":{"sr":1,"lat":13274,"cost":6.1},"booking.com":{"sr":1,"lat":52408,"cost":1.07},"capterra.com":{"sr":1,"lat":17240,"cost":6.05},"ebay.com":{"sr":1,"lat":7004,"cost":4.1},"g2.com":{"sr":0.75,"lat":2668,"cost":13.75},"github.com":{"sr":1,"lat":6165,"cost":4.55},"google.com":{"sr":1,"lat":12652,"cost":1.5},"idealista.com":{"sr":0.9,"lat":11481,"cost":2},"indeed.com":{"sr":1,"lat":20786,"cost":13.25},"instagram.com":{"sr":1,"lat":6603,"cost":2.6},"linkedin.com":{"sr":1,"lat":8881,"cost":4},"reddit.com":{"sr":1,"lat":19985,"cost":44},"tripadvisor.com":{"sr":1,"lat":54366,"cost":7.21},"trustpilot.com":{"sr":0.85,"lat":22533,"cost":0.47},"walmart.com":{"sr":0.8,"lat":56024,"cost":3.06},"x.com":{"sr":1,"lat":16336,"cost":5},"youtube.com":{"sr":0.95,"lat":24406,"cost":4},"zillow.com":{"sr":1,"lat":11850,"cost":3}}},{"slug":"bright-data","name":"Bright Data","tagline":"Enterprise Web Unlocker & Scraping Browser infrastructure with flat per-1K pricing","free_tier":"5,000 free requests/month","starting_usd":0,"base_cost":1.5,"js_mult":1,"res_mult":1,"js_res_mult":1.67,"avg_sr":0.9467,"avg_lat":14589.6,"avg_bench_cost":1.55,"affiliate_url":"https://brightdata.com/pricing/web-unlocker","targets":{"amazon.com":{"sr":0.967,"lat":3392,"cost":1.5},"bestbuy.com":{"sr":0.833,"lat":10292,"cost":2.5},"bing.com":{"sr":1,"lat":4484,"cost":1.5},"booking.com":{"sr":0.867,"lat":31353,"cost":1.5},"capterra.com":{"sr":0.8,"lat":51932,"cost":1.5},"ebay.com":{"sr":0.9333,"lat":10043,"cost":1.5},"g2.com":{"sr":0.833,"lat":43458,"cost":1.5},"github.com":{"sr":1,"lat":1443,"cost":1.5},"google.com":{"sr":1,"lat":3139,"cost":1.5},"idealista.com":{"sr":0.967,"lat":25687,"cost":1.5},"indeed.com":{"sr":1,"lat":6552,"cost":1.5},"instagram.com":{"sr":1,"lat":2730,"cost":1.5},"linkedin.com":{"sr":1,"lat":5380,"cost":1.5},"reddit.com":{"sr":1,"lat":1416,"cost":1.5},"tripadvisor.com":{"sr":1,"lat":18385,"cost":1.5},"trustpilot.com":{"sr":0.8,"lat":33626,"cost":1.5},"walmart.com":{"sr":0.9667,"lat":13318,"cost":1.5},"x.com":{"sr":0.967,"lat":17547,"cost":1.5},"youtube.com":{"sr":1,"lat":2462,"cost":1.5},"zillow.com":{"sr":1,"lat":5154,"cost":1.5}}},{"slug":"scrapfly","name":"Scrapfly","tagline":"High-speed anti-scraping bypass API with ASP (Anti-Scraping Protection) and cloud browsers","free_tier":"1,000 free credits renewing monthly, no card required","starting_usd":30,"base_cost":0.15,"js_mult":5,"res_mult":25,"js_res_mult":30,"avg_sr":0.9345,"avg_lat":4776.8,"avg_bench_cost":2.69,"affiliate_url":"https://scrapfly.io/pricing","targets":{"amazon.com":{"sr":1,"lat":4729,"cost":3.75},"bestbuy.com":{"sr":0.9,"lat":5539,"cost":3.37},"bing.com":{"sr":0.98,"lat":2593,"cost":0.15},"booking.com":{"sr":0.98,"lat":7637,"cost":4.07},"capterra.com":{"sr":0.99,"lat":4406,"cost":6.76},"ebay.com":{"sr":0.6,"lat":8528,"cost":0.82},"g2.com":{"sr":1,"lat":5125,"cost":6},"github.com":{"sr":1,"lat":4265,"cost":3.75},"google.com":{"sr":0.6333,"lat":8164,"cost":0.9},"idealista.com":{"sr":0.82,"lat":2350,"cost":3.07},"indeed.com":{"sr":1,"lat":6172,"cost":3.75},"instagram.com":{"sr":0.98,"lat":3680,"cost":0.15},"linkedin.com":{"sr":1,"lat":3111,"cost":3.9},"reddit.com":{"sr":1,"lat":2620,"cost":3.67},"tripadvisor.com":{"sr":0.86,"lat":8611,"cost":4.51},"trustpilot.com":{"sr":1,"lat":1654,"cost":3.75},"walmart.com":{"sr":1,"lat":3362,"cost":0.15},"x.com":{"sr":0.98,"lat":5594,"cost":0.15},"youtube.com":{"sr":1,"lat":1547,"cost":0.15},"zillow.com":{"sr":0.9667,"lat":5849,"cost":0.9}}},{"slug":"oxylabs","name":"Oxylabs","tagline":"Enterprise Web Scraper API with unified subscription across Search, E-Commerce, and LLM scrapers","free_tier":"Free trial available on signup","starting_usd":15,"base_cost":0.5,"js_mult":1.35,"res_mult":2,"js_res_mult":2.7,"avg_sr":0.9342,"avg_lat":13098.8,"avg_bench_cost":7.0,"affiliate_url":"https://oxylabs.io/pricing/web-scraper-api","targets":{"amazon.com":{"sr":1,"lat":10223,"cost":7},"bestbuy.com":{"sr":0.75,"lat":34097,"cost":7},"bing.com":{"sr":1,"lat":6980,"cost":7},"booking.com":{"sr":0.8667,"lat":30935,"cost":7},"capterra.com":{"sr":1,"lat":18447,"cost":7},"ebay.com":{"sr":1,"lat":7013,"cost":7},"g2.com":{"sr":0.8333,"lat":23030,"cost":7},"github.com":{"sr":1,"lat":4040,"cost":7},"google.com":{"sr":1,"lat":6680,"cost":7},"idealista.com":{"sr":0.9,"lat":7775,"cost":7},"indeed.com":{"sr":1,"lat":27583,"cost":7},"instagram.com":{"sr":1,"lat":14317,"cost":7},"linkedin.com":{"sr":1,"lat":4180,"cost":7},"reddit.com":{"sr":1,"lat":5043,"cost":7},"tripadvisor.com":{"sr":0.9167,"lat":16333,"cost":7},"trustpilot.com":{"sr":0.4167,"lat":24013,"cost":7},"walmart.com":{"sr":1,"lat":4373,"cost":7},"x.com":{"sr":1,"lat":6750,"cost":7},"youtube.com":{"sr":1,"lat":5003,"cost":7},"zillow.com":{"sr":1,"lat":5160,"cost":7}}},{"slug":"scrapegraphai","name":"ScrapeGraphAI","tagline":"AI-native LLM scraping & structured extraction API built for Markdown and JSON schemas","free_tier":"500 one-time API credits","starting_usd":20,"base_cost":2,"js_mult":1,"res_mult":2,"js_res_mult":3,"avg_sr":0.8867,"avg_lat":5780.3,"avg_bench_cost":6.44,"affiliate_url":"https://scrapegraphai.com/pricing","targets":{"amazon.com":{"sr":1,"lat":6931,"cost":2},"bestbuy.com":{"sr":0,"lat":0,"cost":0.0},"bing.com":{"sr":1,"lat":559,"cost":2},"booking.com":{"sr":1,"lat":7312,"cost":12},"capterra.com":{"sr":1,"lat":175,"cost":12},"ebay.com":{"sr":1,"lat":2996,"cost":12},"g2.com":{"sr":0.9667,"lat":16008,"cost":12},"github.com":{"sr":1,"lat":1772,"cost":2},"google.com":{"sr":1,"lat":1166,"cost":2},"idealista.com":{"sr":1,"lat":1566,"cost":12},"indeed.com":{"sr":1,"lat":4179,"cost":12},"instagram.com":{"sr":1,"lat":9259,"cost":2},"linkedin.com":{"sr":1,"lat":11763,"cost":2},"reddit.com":{"sr":1,"lat":2766,"cost":2},"tripadvisor.com":{"sr":0.9333,"lat":6802,"cost":2},"trustpilot.com":{"sr":1,"lat":5320,"cost":12},"walmart.com":{"sr":0.9667,"lat":1609,"cost":12},"x.com":{"sr":0.8667,"lat":27127,"cost":2},"youtube.com":{"sr":1,"lat":8296,"cost":2},"zillow.com":{"sr":0,"lat":0,"cost":0.0}}},{"slug":"webscrapingapi","name":"WebScrapingAPI","tagline":"Multi-product scraping suite with separate Scraper, Google Search, and Amazon APIs","free_tier":"5,000 free requests (plus 100 Google / 100 Amazon trial calls)","starting_usd":19,"base_cost":2.45,"js_mult":5,"res_mult":5,"js_res_mult":10,"avg_sr":0.8691,"avg_lat":14844.2,"avg_bench_cost":6.62,"affiliate_url":"https://www.webscrapingapi.com/pricing","targets":{"amazon.com":{"sr":1,"lat":2930,"cost":2.45},"bestbuy.com":{"sr":0.87,"lat":7448,"cost":12.25},"bing.com":{"sr":0.51,"lat":2201,"cost":2.45},"booking.com":{"sr":0.9333,"lat":24251,"cost":12.25},"capterra.com":{"sr":0.93,"lat":46202,"cost":2.45},"ebay.com":{"sr":0.692,"lat":25856,"cost":24.5},"g2.com":{"sr":0.959,"lat":50876,"cost":2.45},"github.com":{"sr":1,"lat":1714,"cost":2.45},"google.com":{"sr":0.99,"lat":3274,"cost":2.45},"idealista.com":{"sr":0.966,"lat":24967,"cost":2.45},"indeed.com":{"sr":0.59,"lat":10340,"cost":12.25},"instagram.com":{"sr":1,"lat":2396,"cost":24.5},"linkedin.com":{"sr":1,"lat":4200,"cost":2.45},"reddit.com":{"sr":1,"lat":2732,"cost":2.45},"tripadvisor.com":{"sr":0.98,"lat":14207,"cost":2.45},"trustpilot.com":{"sr":0.778,"lat":22559,"cost":2.45},"walmart.com":{"sr":0.247,"lat":13902,"cost":2.45},"x.com":{"sr":0.97,"lat":18011,"cost":2.45},"youtube.com":{"sr":1,"lat":2211,"cost":2.45},"zillow.com":{"sr":0.9667,"lat":16608,"cost":12.25}}},{"slug":"scrapingbee","name":"ScrapingBee","tagline":"Developer-friendly headless browser & proxy scraping API with dedicated SERP/e-commerce endpoints","free_tier":"1,000 free API credits trial","starting_usd":19,"base_cost":0.19,"js_mult":5,"res_mult":10,"js_res_mult":25,"avg_sr":0.8512,"avg_lat":22736.1,"avg_bench_cost":2.78,"affiliate_url":"https://www.scrapingbee.com/pricing/","targets":{"amazon.com":{"sr":1,"lat":4900,"cost":0.2},"bestbuy.com":{"sr":1,"lat":47300,"cost":4.9},"bing.com":{"sr":1,"lat":900,"cost":0.2},"booking.com":{"sr":0.97,"lat":38900,"cost":4.9},"capterra.com":{"sr":1,"lat":24200,"cost":4.9},"ebay.com":{"sr":0.98,"lat":9600,"cost":4.9},"g2.com":{"sr":0,"lat":90802,"cost":4.9},"github.com":{"sr":1,"lat":1300,"cost":0.2},"google.com":{"sr":1,"lat":2985,"cost":4.9},"idealista.com":{"sr":0.54,"lat":110600,"cost":14.7},"indeed.com":{"sr":0.9,"lat":3500,"cost":0.2},"instagram.com":{"sr":0.99,"lat":2300,"cost":0.98},"linkedin.com":{"sr":1,"lat":2100,"cost":0.2},"reddit.com":{"sr":0.67,"lat":2700,"cost":0.2},"tripadvisor.com":{"sr":0.52,"lat":7158,"cost":0.2},"trustpilot.com":{"sr":0.91,"lat":40800,"cost":4.9},"walmart.com":{"sr":0.84,"lat":4500,"cost":0.98},"x.com":{"sr":1,"lat":1000,"cost":0.2},"youtube.com":{"sr":0.77,"lat":1300,"cost":0.2},"zillow.com":{"sr":0.9333,"lat":57877,"cost":0.0}}},{"slug":"zyte","name":"Zyte API","tagline":"Pay-as-you-go unblocking & AI extraction API from the creators of Scrapy","free_tier":"Free trial credit, no credit card required","starting_usd":0,"base_cost":0.13,"js_mult":7.77,"res_mult":1,"js_res_mult":7.77,"avg_sr":0.83,"avg_lat":11466.4,"avg_bench_cost":3.5,"affiliate_url":"https://www.zyte.com/pricing/","targets":{"amazon.com":{"sr":1,"lat":2953,"cost":3.5},"bestbuy.com":{"sr":0.7,"lat":5682,"cost":3.5},"bing.com":{"sr":1,"lat":941,"cost":3.5},"booking.com":{"sr":0.9,"lat":10796,"cost":3.5},"capterra.com":{"sr":1,"lat":7176,"cost":3.5},"ebay.com":{"sr":0.833,"lat":17633,"cost":3.5},"g2.com":{"sr":0,"lat":0,"cost":3.5},"github.com":{"sr":1,"lat":2601,"cost":3.5},"google.com":{"sr":0.933,"lat":17960,"cost":3.5},"idealista.com":{"sr":0.9,"lat":20758,"cost":3.5},"indeed.com":{"sr":0.767,"lat":26238,"cost":3.5},"instagram.com":{"sr":1,"lat":3103,"cost":3.5},"linkedin.com":{"sr":0,"lat":0,"cost":3.5},"reddit.com":{"sr":0.967,"lat":6476,"cost":3.5},"tripadvisor.com":{"sr":0.9333,"lat":30954,"cost":3.5},"trustpilot.com":{"sr":0.967,"lat":12214,"cost":3.5},"walmart.com":{"sr":1,"lat":6227,"cost":3.5},"x.com":{"sr":0.967,"lat":14674,"cost":3.5},"youtube.com":{"sr":1,"lat":4041,"cost":3.5},"zillow.com":{"sr":0.733,"lat":38901,"cost":3.5}}},{"slug":"zenrows","name":"ZenRows","tagline":"All-in-one Fetch, Extract, Batch & Browser API with transparent credit pricing","free_tier":"5,000 credits/month forever, no card required","starting_usd":19,"base_cost":0.42,"js_mult":5,"res_mult":10,"js_res_mult":25,"avg_sr":0.8153,"avg_lat":11007.2,"avg_bench_cost":4.59,"affiliate_url":"https://www.zenrows.com/pricing","targets":{"amazon.com":{"sr":0.74,"lat":1852,"cost":0.28},"bestbuy.com":{"sr":0,"lat":0,"cost":0.0},"bing.com":{"sr":1,"lat":5551,"cost":7},"booking.com":{"sr":0.8667,"lat":8335,"cost":7},"capterra.com":{"sr":1,"lat":7689,"cost":1.4},"ebay.com":{"sr":0.6667,"lat":38290,"cost":7},"g2.com":{"sr":0.8,"lat":18219,"cost":7},"github.com":{"sr":1,"lat":853,"cost":0.28},"google.com":{"sr":1,"lat":13051,"cost":7},"idealista.com":{"sr":0.9667,"lat":12028,"cost":7},"indeed.com":{"sr":1,"lat":9251,"cost":7},"instagram.com":{"sr":0,"lat":0,"cost":0.0},"linkedin.com":{"sr":1,"lat":1678,"cost":0.28},"reddit.com":{"sr":1,"lat":7184,"cost":7},"tripadvisor.com":{"sr":0.9667,"lat":37655,"cost":7},"trustpilot.com":{"sr":0.9667,"lat":35989,"cost":7},"walmart.com":{"sr":0.3333,"lat":7552,"cost":2.8},"x.com":{"sr":1,"lat":800,"cost":0.28},"youtube.com":{"sr":1,"lat":1067,"cost":0.28},"zillow.com":{"sr":1,"lat":13101,"cost":7}}},{"slug":"scrapingdog","name":"Scrapingdog","tagline":"Fast, budget-friendly general & SERP scraping API with every endpoint unlocked on all plans","free_tier":"100 request credits forever, no credit card required","starting_usd":40,"base_cost":0.2,"js_mult":5,"res_mult":10,"js_res_mult":25,"avg_sr":0.8055,"avg_lat":6169.1,"avg_bench_cost":2.27,"affiliate_url":"https://www.scrapingdog.com/pricing/","targets":{"amazon.com":{"sr":1,"lat":3584,"cost":0.2},"bestbuy.com":{"sr":0.53,"lat":12402,"cost":0.2},"bing.com":{"sr":1,"lat":5307,"cost":0.2},"booking.com":{"sr":0.8667,"lat":8290,"cost":5},"capterra.com":{"sr":1,"lat":5625,"cost":0.2},"ebay.com":{"sr":1,"lat":2801,"cost":1},"g2.com":{"sr":0,"lat":0,"cost":0.0},"github.com":{"sr":1,"lat":5898,"cost":0.2},"google.com":{"sr":1,"lat":1487,"cost":1},"idealista.com":{"sr":0.31,"lat":11693,"cost":5},"indeed.com":{"sr":0.68,"lat":6415,"cost":0.2},"instagram.com":{"sr":1,"lat":3660,"cost":1},"linkedin.com":{"sr":1,"lat":3264,"cost":10},"reddit.com":{"sr":0.9333,"lat":11697,"cost":5},"tripadvisor.com":{"sr":0.24,"lat":7275,"cost":5},"trustpilot.com":{"sr":0.99,"lat":22920,"cost":5},"walmart.com":{"sr":1,"lat":4089,"cost":1},"x.com":{"sr":1,"lat":1458,"cost":1},"youtube.com":{"sr":1,"lat":1640,"cost":1},"zillow.com":{"sr":0.56,"lat":3876,"cost":1}}},{"slug":"scraperapi","name":"ScraperAPI","tagline":"High-scale web data infrastructure with 400M+ proxy IPs and scheduled DataPipelines","free_tier":"7-day free trial with 5,000 API credits (no card required)","starting_usd":49,"base_cost":0.49,"js_mult":10,"res_mult":10,"js_res_mult":25,"avg_sr":0.7547,"avg_lat":13207.0,"avg_bench_cost":12.04,"affiliate_url":"https://www.scraperapi.com/pricing/","targets":{"amazon.com":{"sr":1,"lat":7297,"cost":2.45},"bestbuy.com":{"sr":1,"lat":1168,"cost":36.75},"bing.com":{"sr":1,"lat":1393,"cost":26.95},"booking.com":{"sr":0.92,"lat":36151,"cost":2.45},"capterra.com":{"sr":1,"lat":529,"cost":4.9},"ebay.com":{"sr":0.99,"lat":5948,"cost":0.49},"g2.com":{"sr":0.9333,"lat":6662,"cost":36.75},"github.com":{"sr":1,"lat":2606,"cost":0.49},"google.com":{"sr":0.97,"lat":5543,"cost":12.25},"idealista.com":{"sr":1,"lat":1922,"cost":0.0},"indeed.com":{"sr":0.6,"lat":3526,"cost":4.9},"instagram.com":{"sr":0,"lat":0,"cost":0.0},"linkedin.com":{"sr":1,"lat":3579,"cost":14.7},"reddit.com":{"sr":0.51,"lat":49956,"cost":19.6},"tripadvisor.com":{"sr":0.64,"lat":47930,"cost":12.25},"trustpilot.com":{"sr":0.02,"lat":54758,"cost":12.25},"walmart.com":{"sr":1,"lat":15554,"cost":0.0},"x.com":{"sr":0,"lat":0,"cost":0.0},"youtube.com":{"sr":1,"lat":5751,"cost":4.9},"zillow.com":{"sr":0.51,"lat":13866,"cost":0.49}}},{"slug":"firecrawl","name":"Firecrawl","tagline":"Open-source-backed web-to-Markdown & LLM crawling API built for RAG and AI agents","free_tier":"1,000 credits/month (500 searches or 1,000 pages)","starting_usd":16,"base_cost":0.83,"js_mult":1,"res_mult":5,"js_res_mult":5,"avg_sr":0.665,"avg_lat":3197.9,"avg_bench_cost":16.7,"affiliate_url":"https://www.firecrawl.dev/pricing","targets":{"amazon.com":{"sr":0.533,"lat":6284,"cost":5.33},"bestbuy.com":{"sr":0.333,"lat":14181,"cost":26.65},"bing.com":{"sr":1,"lat":420,"cost":5.33},"booking.com":{"sr":0.9,"lat":4088,"cost":5.33},"capterra.com":{"sr":0.967,"lat":2031,"cost":5.33},"ebay.com":{"sr":1,"lat":500,"cost":26.65},"g2.com":{"sr":0.833,"lat":11575,"cost":26.65},"github.com":{"sr":1,"lat":2577,"cost":5.33},"google.com":{"sr":0,"lat":0,"cost":0.0},"idealista.com":{"sr":1,"lat":388,"cost":26.65},"indeed.com":{"sr":0.4,"lat":3428,"cost":26.65},"instagram.com":{"sr":0,"lat":0,"cost":0.0},"linkedin.com":{"sr":0,"lat":0,"cost":0.0},"reddit.com":{"sr":0,"lat":0,"cost":0.0},"tripadvisor.com":{"sr":1,"lat":433,"cost":26.65},"trustpilot.com":{"sr":1,"lat":419,"cost":26.65},"walmart.com":{"sr":1,"lat":437,"cost":26.65},"x.com":{"sr":1,"lat":5855,"cost":0.0},"youtube.com":{"sr":1,"lat":4137,"cost":5.33},"zillow.com":{"sr":0.333,"lat":7205,"cost":5.33}}},{"slug":"scrapingant","name":"ScrapingAnt","tagline":"Headless Chrome scraping API with generous 10,000 free monthly credits","free_tier":"10,000 free credits every month, no credit card required","starting_usd":null,"base_cost":1,"js_mult":10,"res_mult":10,"js_res_mult":25,"avg_sr":0.562,"avg_lat":23002.3,"avg_bench_cost":2.3,"affiliate_url":"https://scrapingant.com/pricing/","targets":{"amazon.com":{"sr":0.96,"lat":17791,"cost":0.19},"bestbuy.com":{"sr":0.38,"lat":13340,"cost":1.9},"bing.com":{"sr":1,"lat":39932,"cost":0.19},"booking.com":{"sr":0.99,"lat":56214,"cost":0.19},"capterra.com":{"sr":0.64,"lat":57865,"cost":0.19},"ebay.com":{"sr":0.19,"lat":21321,"cost":0.19},"g2.com":{"sr":0,"lat":0,"cost":0.0},"github.com":{"sr":1,"lat":5190,"cost":0.19},"google.com":{"sr":0.42,"lat":31947,"cost":23.75},"idealista.com":{"sr":0,"lat":0,"cost":0.0},"indeed.com":{"sr":0.54,"lat":56265,"cost":0.19},"instagram.com":{"sr":1,"lat":12417,"cost":0.0},"linkedin.com":{"sr":0,"lat":0,"cost":0.0},"reddit.com":{"sr":1,"lat":9318,"cost":0.0},"tripadvisor.com":{"sr":0,"lat":0,"cost":0.0},"trustpilot.com":{"sr":0,"lat":0,"cost":0.0},"walmart.com":{"sr":1,"lat":37339,"cost":0.0},"x.com":{"sr":0.3,"lat":5832,"cost":0.19},"youtube.com":{"sr":0.91,"lat":38480,"cost":0.19},"zillow.com":{"sr":0.91,"lat":56795,"cost":0.19}}},{"slug":"serpapi","name":"SerpApi","tagline":"Specialized real-time search engine results (SERP) API with U.S. Legal Shield","free_tier":"250 free searches/month","starting_usd":null,"base_cost":25,"js_mult":1,"res_mult":1,"js_res_mult":1,"avg_sr":0.1,"avg_lat":774.5,"avg_bench_cost":25.0,"affiliate_url":"https://serpapi.com/pricing","targets":{"amazon.com":{"sr":0,"lat":0,"cost":25},"bestbuy.com":{"sr":0,"lat":0,"cost":25},"bing.com":{"sr":1,"lat":13030,"cost":25},"booking.com":{"sr":0,"lat":0,"cost":25},"capterra.com":{"sr":0,"lat":0,"cost":25},"ebay.com":{"sr":0,"lat":0,"cost":25},"g2.com":{"sr":0,"lat":0,"cost":25},"github.com":{"sr":0,"lat":0,"cost":25},"google.com":{"sr":1,"lat":2460,"cost":25},"idealista.com":{"sr":0,"lat":0,"cost":25},"indeed.com":{"sr":0,"lat":0,"cost":25},"instagram.com":{"sr":0,"lat":0,"cost":25},"linkedin.com":{"sr":0,"lat":0,"cost":25},"reddit.com":{"sr":0,"lat":0,"cost":25},"tripadvisor.com":{"sr":0,"lat":0,"cost":25},"trustpilot.com":{"sr":0,"lat":0,"cost":25},"walmart.com":{"sr":0,"lat":0,"cost":25},"x.com":{"sr":0,"lat":0,"cost":25},"youtube.com":{"sr":0,"lat":0,"cost":25},"zillow.com":{"sr":0,"lat":0,"cost":25}}}]}</script>
+    </section>
+
+    <section id="apis" class="card">
+      <h2>All 16 API Profiles</h2>
+      <div class="grid-4"><div class="kpi">
+          <div class="label">99.4% avg success &middot; 4.2s</div>
+          <div style="margin:6px 0;"><a href="apis/scrape-do/index.html"><strong>Scrape.do</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Hobby ($29/mo, 250K credits)</div>
+        </div><div class="kpi">
+          <div class="label">95.9% avg success &middot; 11.9s</div>
+          <div style="margin:6px 0;"><a href="apis/decodo/index.html"><strong>Decodo (formerly Smartproxy)</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">verify_before_launch</div>
+        </div><div class="kpi">
+          <div class="label">95.2% avg success &middot; 19.5s</div>
+          <div style="margin:6px 0;"><a href="apis/apify/index.html"><strong>Apify</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Starter ($19/mo usage credit + PAYG)</div>
+        </div><div class="kpi">
+          <div class="label">94.7% avg success &middot; 14.6s</div>
+          <div style="margin:6px 0;"><a href="apis/bright-data/index.html"><strong>Bright Data</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">PAYG ($1.50/1K) / Growth ($499/mo)</div>
+        </div><div class="kpi">
+          <div class="label">93.5% avg success &middot; 4.8s</div>
+          <div style="margin:6px 0;"><a href="apis/scrapfly/index.html"><strong>Scrapfly</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Discovery ($30/mo, 200K credits)</div>
+        </div><div class="kpi">
+          <div class="label">93.4% avg success &middot; 13.1s</div>
+          <div style="margin:6px 0;"><a href="apis/oxylabs/index.html"><strong>Oxylabs</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Starter ($15/mo, from $0.50/1K)</div>
+        </div><div class="kpi">
+          <div class="label">88.7% avg success &middot; 5.8s</div>
+          <div style="margin:6px 0;"><a href="apis/scrapegraphai/index.html"><strong>ScrapeGraphAI</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Starter ($20/mo, 10K credits)</div>
+        </div><div class="kpi">
+          <div class="label">86.9% avg success &middot; 14.8s</div>
+          <div style="margin:6px 0;"><a href="apis/webscrapingapi/index.html"><strong>WebScrapingAPI</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Scraper API Starter ($19/mo)</div>
+        </div><div class="kpi">
+          <div class="label">85.1% avg success &middot; 22.7s</div>
+          <div style="margin:6px 0;"><a href="apis/scrapingbee/index.html"><strong>ScrapingBee</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Hobby ($19/mo, 100K credits)</div>
+        </div><div class="kpi">
+          <div class="label">83.0% avg success &middot; 11.5s</div>
+          <div style="margin:6px 0;"><a href="apis/zyte/index.html"><strong>Zyte API</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Pay-As-You-Go ($0 min) / $100/mo Committed</div>
+        </div><div class="kpi">
+          <div class="label">81.5% avg success &middot; 11.0s</div>
+          <div style="margin:6px 0;"><a href="apis/zenrows/index.html"><strong>ZenRows</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Build ($19/mo, 45K credits)</div>
+        </div><div class="kpi">
+          <div class="label">80.5% avg success &middot; 6.2s</div>
+          <div style="margin:6px 0;"><a href="apis/scrapingdog/index.html"><strong>Scrapingdog</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Lite ($40/mo, 200K credits)</div>
+        </div><div class="kpi">
+          <div class="label">75.5% avg success &middot; 13.2s</div>
+          <div style="margin:6px 0;"><a href="apis/scraperapi/index.html"><strong>ScraperAPI</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Hobby ($49/mo, 100K credits)</div>
+        </div><div class="kpi">
+          <div class="label">66.5% avg success &middot; 3.2s</div>
+          <div style="margin:6px 0;"><a href="apis/firecrawl/index.html"><strong>Firecrawl</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Standard ($83/mo annual, 100K credits)</div>
+        </div><div class="kpi">
+          <div class="label">56.2% avg success &middot; 23.0s</div>
+          <div style="margin:6px 0;"><a href="apis/scrapingant/index.html"><strong>ScrapingAnt</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">verify_before_launch</div>
+        </div><div class="kpi">
+          <div class="label">10.0% avg success &middot; 774ms</div>
+          <div style="margin:6px 0;"><a href="apis/serpapi/index.html"><strong>SerpApi</strong></a></div>
+          <div style="font-size:0.82rem;color:var(--muted);">Big Data ($275/mo, 30K searches; lower tiers verify_before_launch)</div>
+        </div></div>
+    </section>
+
+    <section id="targets" class="card">
+      <h2>Benchmarks by Target Website (20 Sites)</h2>
+      <p style="color:var(--muted);margin-top:0;">See which scraping APIs actually unblock each target and at what effective cost per 1,000 requests.</p>
+      <div class="chip-list"><a class="chip" href="target/amazon-com/index.html">amazon.com</a><a class="chip" href="target/bestbuy-com/index.html">bestbuy.com</a><a class="chip" href="target/bing-com/index.html">bing.com</a><a class="chip" href="target/booking-com/index.html">booking.com</a><a class="chip" href="target/capterra-com/index.html">capterra.com</a><a class="chip" href="target/ebay-com/index.html">ebay.com</a><a class="chip" href="target/g2-com/index.html">g2.com</a><a class="chip" href="target/github-com/index.html">github.com</a><a class="chip" href="target/google-com/index.html">google.com</a><a class="chip" href="target/idealista-com/index.html">idealista.com</a><a class="chip" href="target/indeed-com/index.html">indeed.com</a><a class="chip" href="target/instagram-com/index.html">instagram.com</a><a class="chip" href="target/linkedin-com/index.html">linkedin.com</a><a class="chip" href="target/reddit-com/index.html">reddit.com</a><a class="chip" href="target/tripadvisor-com/index.html">tripadvisor.com</a><a class="chip" href="target/trustpilot-com/index.html">trustpilot.com</a><a class="chip" href="target/walmart-com/index.html">walmart.com</a><a class="chip" href="target/x-com/index.html">x.com</a><a class="chip" href="target/youtube-com/index.html">youtube.com</a><a class="chip" href="target/zillow-com/index.html">zillow.com</a></div>
+    </section>
+
+    <section id="comparisons" class="card">
+      <h2>Popular Head-to-Head Comparisons</h2>
+      <p style="color:var(--muted);margin-top:0;">Side-by-side pricing, credit multipliers, and target-by-target benchmark winners across all 120 provider pairs.</p>
+      <div class="chip-list"><a class="chip" href="compare/scrapingbee-vs-zyte/index.html">ScrapingBee vs Zyte API</a><a class="chip" href="compare/scrapingbee-vs-zenrows/index.html">ScrapingBee vs ZenRows</a><a class="chip" href="compare/scrapingbee-vs-scrapingdog/index.html">ScrapingBee vs Scrapingdog</a><a class="chip" href="compare/zenrows-vs-zyte/index.html">ZenRows vs Zyte API</a><a class="chip" href="compare/scrapingdog-vs-zyte/index.html">Scrapingdog vs Zyte API</a><a class="chip" href="compare/scrapingdog-vs-zenrows/index.html">Scrapingdog vs ZenRows</a><a class="chip" href="compare/scraperapi-vs-scrapingbee/index.html">ScraperAPI vs ScrapingBee</a><a class="chip" href="compare/scraperapi-vs-zyte/index.html">ScraperAPI vs Zyte API</a><a class="chip" href="compare/scraperapi-vs-zenrows/index.html">ScraperAPI vs ZenRows</a><a class="chip" href="compare/scraperapi-vs-scrapingdog/index.html">ScraperAPI vs Scrapingdog</a><a class="chip" href="compare/scrape-do-vs-scrapingbee/index.html">Scrape.do vs ScrapingBee</a><a class="chip" href="compare/scrape-do-vs-zyte/index.html">Scrape.do vs Zyte API</a><a class="chip" href="compare/decodo-vs-scrapingbee/index.html">Decodo (formerly Smartproxy) vs ScrapingBee</a><a class="chip" href="compare/scrape-do-vs-zenrows/index.html">Scrape.do vs ZenRows</a><a class="chip" href="compare/apify-vs-scrapingbee/index.html">Apify vs ScrapingBee</a><a class="chip" href="compare/scrape-do-vs-scrapingdog/index.html">Scrape.do vs Scrapingdog</a><a class="chip" href="compare/bright-data-vs-scrapingbee/index.html">Bright Data vs ScrapingBee</a><a class="chip" href="compare/decodo-vs-zyte/index.html">Decodo (formerly Smartproxy) vs Zyte API</a><a class="chip" href="compare/scrapfly-vs-scrapingbee/index.html">Scrapfly vs ScrapingBee</a><a class="chip" href="compare/oxylabs-vs-scrapingbee/index.html">Oxylabs vs ScrapingBee</a><a class="chip" href="compare/apify-vs-zyte/index.html">Apify vs Zyte API</a><a class="chip" href="compare/bright-data-vs-zyte/index.html">Bright Data vs Zyte API</a><a class="chip" href="compare/decodo-vs-zenrows/index.html">Decodo (formerly Smartproxy) vs ZenRows</a><a class="chip" href="compare/apify-vs-zenrows/index.html">Apify vs ZenRows</a><a class="chip" href="compare/scrapfly-vs-zyte/index.html">Scrapfly vs Zyte API</a><a class="chip" href="compare/decodo-vs-scrapingdog/index.html">Decodo (formerly Smartproxy) vs Scrapingdog</a><a class="chip" href="compare/oxylabs-vs-zyte/index.html">Oxylabs vs Zyte API</a><a class="chip" href="compare/bright-data-vs-zenrows/index.html">Bright Data vs ZenRows</a><a class="chip" href="compare/apify-vs-scrapingdog/index.html">Apify vs Scrapingdog</a><a class="chip" href="compare/bright-data-vs-scrapingdog/index.html">Bright Data vs Scrapingdog</a><a class="chip" href="compare/scrapfly-vs-zenrows/index.html">Scrapfly vs ZenRows</a><a class="chip" href="compare/oxylabs-vs-zenrows/index.html">Oxylabs vs ZenRows</a><a class="chip" href="compare/scrape-do-vs-scraperapi/index.html">Scrape.do vs ScraperAPI</a><a class="chip" href="compare/scrapfly-vs-scrapingdog/index.html">Scrapfly vs Scrapingdog</a><a class="chip" href="compare/oxylabs-vs-scrapingdog/index.html">Oxylabs vs Scrapingdog</a><a class="chip" href="compare/scrapegraphai-vs-scrapingbee/index.html">ScrapeGraphAI vs ScrapingBee</a></div>
+    </section>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>ScrapeIndex</strong> &mdash; Independent Web Scraping &amp; Web-Data API Benchmarks, Pricing &amp; Cost Calculator</p>
+      <p>Affiliate disclosure: Some outbound links on ScrapeIndex are sponsored or affiliate links. If you subscribe through them, we may earn a commission at no extra cost to you. Benchmark rankings are strictly data-driven from public datasets and never sold.</p>
+      <p>Benchmark data: <a href="https://scrapingtest.com/web-scraping-api" rel="noopener noreferrer" target="_blank">ScrapingTest</a> (CC BY 4.0). Last updated: 2026-12-23.</p>
+      <p>Independent, automated reference index. No personal data collected; no vendor pay-to-rank.</p>
+    </div>
+  </footer>
+  <script src="assets/calculator.js" defer></script>
+</body>
+</html>
