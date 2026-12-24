@@ -7,7 +7,16 @@ ScrapeIndex is an independent, programmatically refreshed directory comparing 16
 
 ## Primary Pages
 - Home & Cost Calculator: https://digitalshelflabs.github.io/scrapeindex/
+- Buyer Guides: https://digitalshelflabs.github.io/scrapeindex/best/
 - Pricing & Benchmark Changelog: https://digitalshelflabs.github.io/scrapeindex/changelog/
+
+## Buyer Guides
+- Cheapest Web Scraping APIs (2026): https://digitalshelflabs.github.io/scrapeindex/best/cheapest-web-scraping-apis/ (top 3: Zyte API, Bright Data, Oxylabs)
+- Best Free Web Scraping APIs & Free Tiers (2026): https://digitalshelflabs.github.io/scrapeindex/best/free-web-scraping-apis/ (top 3: ScrapingAnt, Decodo (formerly Smartproxy), Bright Data)
+- Fastest Web Scraping APIs by Average Latency (2026): https://digitalshelflabs.github.io/scrapeindex/best/fastest-web-scraping-apis/ (top 3: SerpApi, Firecrawl, Scrape.do)
+- Highest Success Rate Web Scraping APIs (2026): https://digitalshelflabs.github.io/scrapeindex/best/highest-success-rate-scraping-apis/ (top 3: Scrape.do, Decodo (formerly Smartproxy), Apify)
+- Best E-Commerce Scraping APIs for Amazon, eBay & Walmart (2026): https://digitalshelflabs.github.io/scrapeindex/best/ecommerce-scraping-apis/ (top 3: Scrape.do, ScraperAPI, ScrapingBee)
+- Best Scraping APIs for AI Agents, LLMs & RAG (2026): https://digitalshelflabs.github.io/scrapeindex/best/ai-agent-scraping-apis/ (top 3: Apify, Oxylabs, ScrapeGraphAI)
 - Sitemap: https://digitalshelflabs.github.io/scrapeindex/sitemap.xml
 
 ## Indexed APIs (16)

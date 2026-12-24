@@ -93,3 +93,8 @@ footer.site-footer { border-top: 1px solid var(--border); background: var(--surf
 .breadcrumb { font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; }
 .breadcrumb a { color: var(--muted); }
 @media (max-width: 640px) { .hero { padding: 24px 0 16px; } th, td { padding: 9px 8px; font-size: 0.84rem; } }
+
+/* FAQ blocks on comparison pages */
+.faq-item { border-top: 1px solid var(--border, #e2e8f0); padding: 10px 0; }
+.faq-item summary { cursor: pointer; }
+.faq-item p { margin: 8px 0 0; }
