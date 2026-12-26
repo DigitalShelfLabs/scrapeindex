@@ -2,40 +2,69 @@
 
 > Independent Web Scraping & Web-Data API Benchmarks, Pricing & Cost Calculator
 
-## About
-ScrapeIndex is an independent, programmatically refreshed directory comparing 16 web scraping and web-data APIs across 20 real-world target websites (320 benchmark measurements).
+ScrapeIndex is an independent directory comparing 16 web scraping and web-data APIs across 20 real-world target websites (320 benchmark measurements). Last updated: 2026-12-23.
+
+## Methodology
+
+Success rates, response times, structured-data flags, and observed cost per 1,000 requests come from the ScrapingTest independent benchmark (https://scrapingtest.com/web-scraping-api, method: https://scrapingtest.com/method), licensed CC BY 4.0. The dataset covers 16 APIs x 20 target websites = 320 measurements. Pricing (starting plans, base cost per 1,000 requests, credit multipliers, free tiers) is taken from each vendor's public pricing page. Average success rate and average latency are means across all 20 targets. Median speed is the median of the per-target average response times, excluding targets where 0 ms was recorded because no response was measured. Overall value score = average success rate / published base cost per 1,000 requests. Rankings are computed from this data only and are never sold.
 
 ## Primary Pages
-- Home & Cost Calculator: https://digitalshelflabs.github.io/scrapeindex/
-- Buyer Guides: https://digitalshelflabs.github.io/scrapeindex/best/
-- Pricing & Benchmark Changelog: https://digitalshelflabs.github.io/scrapeindex/changelog/
+
+- [Home and cost calculator](https://digitalshelflabs.github.io/scrapeindex/): Ranked overview of all 16 APIs with an interactive monthly cost calculator.
+- [Buyer guides](https://digitalshelflabs.github.io/scrapeindex/best/): Shortlists by price, free tier, speed, success rate, e-commerce, AI agents, and LLMs.
+- [Alternatives guides](https://digitalshelflabs.github.io/scrapeindex/alternatives/): Switching guides for each API with cheaper, higher-success, and best-value alternatives.
+- [Pricing and benchmark changelog](https://digitalshelflabs.github.io/scrapeindex/changelog/): Recorded pricing and data changes.
+
+## Vendor Profiles
+
+- [Scrape.do](https://digitalshelflabs.github.io/scrapeindex/apis/scrape-do/): 99.4% avg success across 20 sites, 4.2s avg latency, 3.1s median speed, $0.12/1K base cost, entry plan Hobby ($29/mo, 250K credits)
+- [Decodo (formerly Smartproxy)](https://digitalshelflabs.github.io/scrapeindex/apis/decodo/): 95.9% avg success across 20 sites, 11.9s avg latency, 4.4s median speed, $0.50/1K base cost, entry plan $19/mo plan (up to 38K pages scraped)
+- [Apify](https://digitalshelflabs.github.io/scrapeindex/apis/apify/): 95.2% avg success across 20 sites, 19.5s avg latency, 13.9s median speed, $1.50/1K base cost, entry plan Starter ($19/mo usage credit + PAYG)
+- [Bright Data](https://digitalshelflabs.github.io/scrapeindex/apis/bright-data/): 94.7% avg success across 20 sites, 14.6s avg latency, 8.3s median speed, $1.50/1K base cost, entry plan PAYG ($1.50/1K) / Growth ($499/mo)
+- [Scrapfly](https://digitalshelflabs.github.io/scrapeindex/apis/scrapfly/): 93.5% avg success across 20 sites, 4.8s avg latency, 4.6s median speed, $0.15/1K base cost, entry plan Discovery ($30/mo, 200K credits)
+- [Oxylabs](https://digitalshelflabs.github.io/scrapeindex/apis/oxylabs/): 93.4% avg success across 20 sites, 13.1s avg latency, 7.4s median speed, $0.50/1K base cost, entry plan Starter ($15/mo, from $0.50/1K)
+- [ScrapeGraphAI](https://digitalshelflabs.github.io/scrapeindex/apis/scrapegraphai/): 88.7% avg success across 20 sites, 5.8s avg latency, 4.7s median speed, $2.00/1K base cost, entry plan Starter ($20/mo, 10K credits)
+- [WebScrapingAPI](https://digitalshelflabs.github.io/scrapeindex/apis/webscrapingapi/): 86.9% avg success across 20 sites, 14.8s avg latency, 12.1s median speed, $2.45/1K base cost, entry plan Scraper API Starter ($19/mo)
+- [ScrapingBee](https://digitalshelflabs.github.io/scrapeindex/apis/scrapingbee/): 85.1% avg success across 20 sites, 22.7s avg latency, 4.7s median speed, $0.19/1K base cost, entry plan Hobby ($19/mo, 100K credits)
+- [Zyte API](https://digitalshelflabs.github.io/scrapeindex/apis/zyte/): 83.0% avg success across 20 sites, 11.5s avg latency, 9.0s median speed, $0.13/1K base cost, entry plan Pay-As-You-Go ($0 min) / $100/mo Committed
+- [ZenRows](https://digitalshelflabs.github.io/scrapeindex/apis/zenrows/): 81.5% avg success across 20 sites, 11.0s avg latency, 8.0s median speed, $0.42/1K base cost, entry plan Build ($19/mo, 45K credits)
+- [Scrapingdog](https://digitalshelflabs.github.io/scrapeindex/apis/scrapingdog/): 80.5% avg success across 20 sites, 6.2s avg latency, 5.3s median speed, $0.20/1K base cost, entry plan Lite ($40/mo, 200K credits)
+- [ScraperAPI](https://digitalshelflabs.github.io/scrapeindex/apis/scraperapi/): 75.5% avg success across 20 sites, 13.2s avg latency, 5.8s median speed, $0.49/1K base cost, entry plan Hobby ($49/mo, 100K credits)
+- [Firecrawl](https://digitalshelflabs.github.io/scrapeindex/apis/firecrawl/): 66.5% avg success across 20 sites, 3.2s avg latency, 3.0s median speed, $0.83/1K base cost, entry plan Standard ($83/mo annual, 100K credits)
+- [ScrapingAnt](https://digitalshelflabs.github.io/scrapeindex/apis/scrapingant/): 56.2% avg success across 20 sites, 23.0s avg latency, 31.9s median speed, $1.00/1K base cost, entry plan Enthusiast ($19/mo, 100K credits)
+- [SerpApi](https://digitalshelflabs.github.io/scrapeindex/apis/serpapi/): 10.0% avg success across 20 sites, 774ms avg latency, 7.7s median speed, $25.00/1K base cost, entry plan Starter ($25/mo, 1K searches)
 
 ## Buyer Guides
-- Cheapest Web Scraping APIs (2026): https://digitalshelflabs.github.io/scrapeindex/best/cheapest-web-scraping-apis/ (top 3: Zyte API, Bright Data, Oxylabs)
-- Best Free Web Scraping APIs & Free Tiers (2026): https://digitalshelflabs.github.io/scrapeindex/best/free-web-scraping-apis/ (top 3: ScrapingAnt, Decodo (formerly Smartproxy), Bright Data)
-- Fastest Web Scraping APIs by Average Latency (2026): https://digitalshelflabs.github.io/scrapeindex/best/fastest-web-scraping-apis/ (top 3: SerpApi, Firecrawl, Scrape.do)
-- Highest Success Rate Web Scraping APIs (2026): https://digitalshelflabs.github.io/scrapeindex/best/highest-success-rate-scraping-apis/ (top 3: Scrape.do, Decodo (formerly Smartproxy), Apify)
-- Best E-Commerce Scraping APIs for Amazon, eBay & Walmart (2026): https://digitalshelflabs.github.io/scrapeindex/best/ecommerce-scraping-apis/ (top 3: Scrape.do, ScraperAPI, ScrapingBee)
-- Best Scraping APIs for AI Agents, LLMs & RAG (2026): https://digitalshelflabs.github.io/scrapeindex/best/ai-agent-scraping-apis/ (top 3: Apify, Oxylabs, ScrapeGraphAI)
-- Sitemap: https://digitalshelflabs.github.io/scrapeindex/sitemap.xml
 
-## Indexed APIs (16)
-- Scrape.do (https://digitalshelflabs.github.io/scrapeindex/apis/scrape-do/): 99.4% avg success across 20 sites, 4.2s avg latency, Hobby ($29/mo, 250K credits)
-- Decodo (formerly Smartproxy) (https://digitalshelflabs.github.io/scrapeindex/apis/decodo/): 95.9% avg success across 20 sites, 11.9s avg latency, $19/mo plan (up to 38K pages scraped)
-- Apify (https://digitalshelflabs.github.io/scrapeindex/apis/apify/): 95.2% avg success across 20 sites, 19.5s avg latency, Starter ($19/mo usage credit + PAYG)
-- Bright Data (https://digitalshelflabs.github.io/scrapeindex/apis/bright-data/): 94.7% avg success across 20 sites, 14.6s avg latency, PAYG ($1.50/1K) / Growth ($499/mo)
-- Scrapfly (https://digitalshelflabs.github.io/scrapeindex/apis/scrapfly/): 93.5% avg success across 20 sites, 4.8s avg latency, Discovery ($30/mo, 200K credits)
-- Oxylabs (https://digitalshelflabs.github.io/scrapeindex/apis/oxylabs/): 93.4% avg success across 20 sites, 13.1s avg latency, Starter ($15/mo, from $0.50/1K)
-- ScrapeGraphAI (https://digitalshelflabs.github.io/scrapeindex/apis/scrapegraphai/): 88.7% avg success across 20 sites, 5.8s avg latency, Starter ($20/mo, 10K credits)
-- WebScrapingAPI (https://digitalshelflabs.github.io/scrapeindex/apis/webscrapingapi/): 86.9% avg success across 20 sites, 14.8s avg latency, Scraper API Starter ($19/mo)
-- ScrapingBee (https://digitalshelflabs.github.io/scrapeindex/apis/scrapingbee/): 85.1% avg success across 20 sites, 22.7s avg latency, Hobby ($19/mo, 100K credits)
-- Zyte API (https://digitalshelflabs.github.io/scrapeindex/apis/zyte/): 83.0% avg success across 20 sites, 11.5s avg latency, Pay-As-You-Go ($0 min) / $100/mo Committed
-- ZenRows (https://digitalshelflabs.github.io/scrapeindex/apis/zenrows/): 81.5% avg success across 20 sites, 11.0s avg latency, Build ($19/mo, 45K credits)
-- Scrapingdog (https://digitalshelflabs.github.io/scrapeindex/apis/scrapingdog/): 80.5% avg success across 20 sites, 6.2s avg latency, Lite ($40/mo, 200K credits)
-- ScraperAPI (https://digitalshelflabs.github.io/scrapeindex/apis/scraperapi/): 75.5% avg success across 20 sites, 13.2s avg latency, Hobby ($49/mo, 100K credits)
-- Firecrawl (https://digitalshelflabs.github.io/scrapeindex/apis/firecrawl/): 66.5% avg success across 20 sites, 3.2s avg latency, Standard ($83/mo annual, 100K credits)
-- ScrapingAnt (https://digitalshelflabs.github.io/scrapeindex/apis/scrapingant/): 56.2% avg success across 20 sites, 23.0s avg latency, Enthusiast ($19/mo, 100K credits)
-- SerpApi (https://digitalshelflabs.github.io/scrapeindex/apis/serpapi/): 10.0% avg success across 20 sites, 774ms avg latency, Starter ($25/mo, 1K searches)
+- [Cheapest Web Scraping APIs (2026)](https://digitalshelflabs.github.io/scrapeindex/best/cheapest-web-scraping-apis/): Web scraping APIs ranked by entry plan price and base cost per 1,000 requests, with benchmark success rates and observed cost per 1K. Top 3: Zyte API, Bright Data, Oxylabs.
+- [Best Free Web Scraping APIs & Free Tiers (2026)](https://digitalshelflabs.github.io/scrapeindex/best/free-web-scraping-apis/): Web scraping APIs compared by free tier allowance, including which free plans renew every month, plus benchmark success rates. Top 3: ScrapingAnt, Decodo (formerly Smartproxy), Bright Data.
+- [Fastest Web Scraping APIs by Average Latency (2026)](https://digitalshelflabs.github.io/scrapeindex/best/fastest-web-scraping-apis/): Web scraping APIs ranked by lowest average response time across 20 benchmarked target websites. Top 3: SerpApi, Firecrawl, Scrape.do.
+- [Highest Success Rate Web Scraping APIs (2026)](https://digitalshelflabs.github.io/scrapeindex/best/highest-success-rate-scraping-apis/): Web scraping APIs ranked by overall success rate in the independent ScrapingTest benchmark across 20 real target sites. Top 3: Scrape.do, Decodo (formerly Smartproxy), Apify.
+- [Best E-Commerce Scraping APIs for Amazon, eBay & Walmart (2026)](https://digitalshelflabs.github.io/scrapeindex/best/ecommerce-scraping-apis/): Web scraping APIs ranked by average benchmark success rate on Amazon, eBay, Walmart, and Best Buy product pages. Top 3: Scrape.do, ScraperAPI, ScrapingBee.
+- [Best Scraping APIs for AI Agents, LLMs & RAG (2026)](https://digitalshelflabs.github.io/scrapeindex/best/ai-agent-scraping-apis/): Web scraping APIs with documented LLM, Markdown, MCP, or structured AI extraction features, ranked by benchmark success rate. Top 3: Apify, Oxylabs, ScrapeGraphAI.
+- [Best AI Web Scraping APIs for LLMs & RAG (2027)](https://digitalshelflabs.github.io/scrapeindex/best/ai-web-scraping-apis-for-llms/): LLM- and RAG-ready web scraping and crawling APIs compared on benchmark success rate, median speed, base cost per 1K, structured-data output, and documented AI features. Top 3: Apify, Oxylabs, ScrapeGraphAI.
 
-## Attribution & License
-Benchmark success rates, latencies, and observed cost-per-1,000 figures are sourced from ScrapingTest (https://scrapingtest.com/web-scraping-api) under CC BY 4.0.
+## Alternatives
+
+- [Apify alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/apify/): best overall value alternative Scrape.do; 11 cheaper and 2 higher-success alternatives.
+- [Bright Data alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/bright-data/): best overall value alternative Scrape.do; 11 cheaper and 3 higher-success alternatives.
+- [Decodo (formerly Smartproxy) alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/decodo/): best overall value alternative Scrape.do; 7 cheaper and 1 higher-success alternative.
+- [Firecrawl alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/firecrawl/): best overall value alternative Scrape.do; 9 cheaper and 13 higher-success alternatives.
+- [Oxylabs alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/oxylabs/): best overall value alternative Scrape.do; 7 cheaper and 5 higher-success alternatives.
+- [Scrape.do alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/scrape-do/): best overall value alternative Zyte API; 0 cheaper and 0 higher-success alternatives.
+- [ScrapeGraphAI alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/scrapegraphai/): best overall value alternative Scrape.do; 13 cheaper and 6 higher-success alternatives.
+- [ScraperAPI alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/scraperapi/): best overall value alternative Scrape.do; 6 cheaper and 12 higher-success alternatives.
+- [Scrapfly alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/scrapfly/): best overall value alternative Scrape.do; 2 cheaper and 4 higher-success alternatives.
+- [ScrapingAnt alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/scrapingant/): best overall value alternative Scrape.do; 10 cheaper and 14 higher-success alternatives.
+- [ScrapingBee alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/scrapingbee/): best overall value alternative Scrape.do; 3 cheaper and 8 higher-success alternatives.
+- [Scrapingdog alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/scrapingdog/): best overall value alternative Scrape.do; 4 cheaper and 11 higher-success alternatives.
+- [SerpApi alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/serpapi/): best overall value alternative Scrape.do; 15 cheaper and 15 higher-success alternatives.
+- [WebScrapingAPI alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/webscrapingapi/): best overall value alternative Scrape.do; 14 cheaper and 7 higher-success alternatives.
+- [ZenRows alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/zenrows/): best overall value alternative Scrape.do; 5 cheaper and 10 higher-success alternatives.
+- [Zyte API alternatives](https://digitalshelflabs.github.io/scrapeindex/alternatives/zyte/): best overall value alternative Scrape.do; 1 cheaper and 9 higher-success alternatives.
+
+## Optional
+
+- [Full LLM-readable summary](https://digitalshelflabs.github.io/scrapeindex/llms-full.txt): Methodology, full benchmark table, buyer guides, and alternatives rankings in one file.
+- [Sitemap](https://digitalshelflabs.github.io/scrapeindex/sitemap.xml): All indexable pages.
+- [Benchmark source: ScrapingTest](https://scrapingtest.com/web-scraping-api): Original benchmark data (CC BY 4.0).

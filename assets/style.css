@@ -98,3 +98,5 @@ footer.site-footer { border-top: 1px solid var(--border); background: var(--surf
 .faq-item { border-top: 1px solid var(--border, #e2e8f0); padding: 10px 0; }
 .faq-item summary { cursor: pointer; }
 .faq-item p { margin: 8px 0 0; }
+
+.deal-badge { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; font-size: 0.74rem; font-weight: 600; border: 1px solid var(--border); background: var(--surface-alt); color: var(--muted); vertical-align: middle; white-space: nowrap; }
