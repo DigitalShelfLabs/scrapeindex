@@ -324,7 +324,7 @@ def render_status_page(doc: Dict[str, Any], template_html: str) -> str:
         p_cell = f'<a href="{esc(e["pricing_url"])}" rel="noopener noreferrer" target="_blank">HTTP {esc(p_code) if p_code else "unreachable"}</a>'
         rows.append(
             "          <tr>"
-            f'<td><a href="../apis/{esc(e["slug"])}/index.html">{esc(e["name"])}</a></td>'
+            f'<td><a href="../apis/{esc(e["slug"])}/">{esc(e["name"])}</a></td>'
             f"<td>{status_cell}</td>"
             f"<td>{FEED_LABELS.get(e.get('feed_type'), '&mdash;')}</td>"
             f"<td>{inc_cell}</td>"
@@ -334,7 +334,7 @@ def render_status_page(doc: Dict[str, Any], template_html: str) -> str:
     s = doc["summary"]
     body = f"""
     <section class="hero">
-      <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; Live Status</div>
+      <div class="breadcrumb"><a href="../">Home</a> &rsaquo; Live Status</div>
       <h1>Live Vendor Status &amp; Pricing-Page Checks</h1>
       <p class="lead">Automated weekly check of the public status feeds and pricing pages of the 16 web scraping &amp; web-data APIs indexed by ScrapeIndex.</p>
       <div class="meta-pills">
@@ -355,7 +355,7 @@ def render_status_page(doc: Dict[str, Any], template_html: str) -> str:
         </tbody>
       </table>
       </div>
-      <p style="font-size:0.85rem;color:var(--muted);margin-top:12px;">Status values come straight from each vendor's own public status page feed at the check time; "No public feed" means the vendor does not publish a machine-readable status feed, not that the service is down. Incident counts marked "active only" cover unresolved incidents only. Machine-readable data: <a href="../status-live.json">status-live.json</a> (generated {esc(doc["generated_at"])}). Refreshed automatically every Monday. See also the <a href="../changelog/index.html">pricing &amp; benchmark changelog</a>.</p>
+      <p style="font-size:0.85rem;color:var(--muted);margin-top:12px;">Status values come straight from each vendor's own public status page feed at the check time; "No public feed" means the vendor does not publish a machine-readable status feed, not that the service is down. Incident counts marked "active only" cover unresolved incidents only. Machine-readable data: <a href="../status-live.json">status-live.json</a> (generated {esc(doc["generated_at"])}). Refreshed automatically every Monday. See also the <a href="../changelog/">pricing &amp; benchmark changelog</a>.</p>
     </article>
 """
     head_end = template_html.index("</head>")
